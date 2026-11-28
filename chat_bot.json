@@ -1,0 +1,13 @@
+{
+  "pairings": [
+    {"category": "welcome",
+      "prompts": ["Hello" , "Welcome" , "hi" , "good to see you again" , "hey" , "hope you are having a great day"]
+    },
+    {"category":  "bye",
+    "prompts":  ["see you later" , "bye" , "have a nice day" , "i am leaving"]},
+    {"category": "news",
+      "prompts": ["give me the latest news" , "what are todays top news" , "breaking news" , "top headlines" , "news"]
+
+    }
+  ]
+}
